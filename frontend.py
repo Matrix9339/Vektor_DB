@@ -59,7 +59,7 @@ CONFIG = {
 
 for msg in st.session_state['msg_history']:
     with st.chat_message(msg['role']):
-        st.text(msg['content'])
+        st.markdown(msg['content'])
 
 user_inp = st.chat_input('Type Here')
 
