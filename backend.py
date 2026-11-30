@@ -20,6 +20,7 @@ model = ChatOpenAI(
     api_key=API_TOKEN,
     base_url=f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1",
     temperature=0.7,
+    disable_streaming=True
 )
 
 class State(TypedDict):
