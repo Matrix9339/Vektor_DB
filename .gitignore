@@ -1,0 +1,14 @@
+# Environment variables & local secrets
+.env
+.streamlit/secrets.toml
+
+# Local SQLite database & temporary journal files (from SqliteSaver)
+*.db
+*.db-shm
+*.db-wal
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
