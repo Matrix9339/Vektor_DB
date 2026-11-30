@@ -72,7 +72,7 @@ if user_inp:
     
     with st.chat_message('assistant'):
         response = st.write_stream(
-            message_chunk for message_chunk, metadata in chatbot.stream(
+            message_chunk.content for message_chunk, metadata in chatbot.stream(
                 {'message': [HumanMessage(content=user_inp)]}, config=CONFIG, stream_mode='messages'
             )
         )
