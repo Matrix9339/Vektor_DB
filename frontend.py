@@ -14,8 +14,7 @@ def reset_chat():
     st.session_state['thread_list'].append(thread_id)
 
 def get_msg(thread_id):
-    snapshot = chatbot.get_state(config={'configurable': {'thread_id':thread_id}}).values['message']
-    return snapshot.values.get("message", [])
+    return chatbot.get_state(config={'configurable': {'thread_id':thread_id}}).values['message']
 
 
 if 'msg_history' not in st.session_state:
